@@ -1,0 +1,7 @@
+"bestiary_db": {
+  "fake_ghost_bandit": {
+    "base_stats": { "ac": 12, "hp": 11, "speed": 30 },
+    "actions": [{ "name": "Scimitar", "hit_bonus": 3, "dmg": "1d6+1" }],
+    "special": "Reveal: Si recibe daño > 5, se revela el disfraz."
+  }
+}

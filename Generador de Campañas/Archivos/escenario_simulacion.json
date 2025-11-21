@@ -1,0 +1,22 @@
+"scenario_simulation": {
+  "encounter_id": "ENC_BARQUERO",
+  "base_context": "El grupo necesita un barco. El barquero es codicioso.",
+  "branches": {
+    "best_case": {
+      "trigger": "Persuasion Check > 15 OR Bribe > 10gp",
+      "outcome_state": "ally_gained",
+      "narrative": "El barquero no solo los lleva, sino que les advierte sobre la niebla."
+    },
+    "normal_case": {
+      "trigger": "Payment standard",
+      "outcome_state": "neutral",
+      "narrative": "El viaje es silencioso y tenso."
+    },
+    "worst_case": {
+      "trigger": "Intimidation Fail OR Combat",
+      "outcome_state": "enemy_alerted",
+      "narrative": "El barquero huye nadando y avisa a los cultistas en la isla.",
+      "consequence": "Add 2 Guards to Final Encounter"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "campaign_meta": {
+    "adventure_code": "DDEX1-3",
+    "title": "Shadows over the Moonsea",
+    "season": "Tyranny of Dragons",
+    "status": "Completed",
+    "summary": "Investigación de ataques de un barco fantasma que culmina en una isla donde los aldeanos tienen un pacto con el Culto del Dragón. Los fantasmas resultaron ser cultistas disfrazados.",
+    "dm_notes": "Consejo para Zigon: Unirse a una facción para obtener resurrección gratuita hasta nivel 5."
+  },
+  "party_roster": [
+    { "name": "Duck", "race": "Aarakocra", "class": "Monje", "notes": "Espíritu de pato/Kenku. Cae inconsciente múltiples veces en el clímax." },
+    { "name": "K-Bar", "race": "Desconocida", "class": "Ranger", "role": "Arquero/Recolector" },
+    { "name": "Derek", "race": "Tiefling", "class": "Mago", "background": "Urchin (Huérfano)" },
+    { "name": "Thrantul (Dan)", "race": "Humano", "class": "Bardo" },
+    { "name": "Tarvin", "race": "Humano", "class": "Guerrero" },
+    { "name": "Zigon", "race": "Humano", "class": "Monje", "status": "Near Death/Dead" },
+    { "name": "Squabbles", "race": "Kobold", "class": "Brujo", "alignment": "Chaotic", "notes": "Busca atención constante." }
+  ],
+  "quest_log": {
+    "main_quest": {
+      "id": "QUEST_GHOST_SHIP",
+      "title": "El Azote del Mar de la Luna",
+      "giver": "Valhagan (Sepulturero)",
+      "location": "Cementerio de Phlan",
+      "objective": "Investigar los ataques del barco fantasma y la conexión con el 'Dracoliche'.",
+      "status": "Success",
+      "outcome": "Barco capturado, pacto roto."
+    }
+  },
+  "investigation_board": {
+    "clues": [
+      {
+        "source": "Yip (El Loco)",
+        "location": "Templo de Kelemvor",
+        "info": "Ojos verdes gigantes, niebla, fuego. Su aldea fue destruida.",
+        "deduction": "El testigo viene de la zona atacada."
+      },
+      {
+        "source": "Aleid Burral (Caballero)",
+        "location": "The Laughing Goblin",
+        "info": "Bitácora de ataques: hace 14, 10, 6 y 2 días.",
+        "deduction": "Hay un patrón temporal predecible."
+      },
+      {
+        "source": "Phyllis (Sanadora Gnomo)",
+        "location": "Casa de Sanación",
+        "item": "Huesos de víctimas",
+        "forensic_analysis": "Falanges cubiertas de resina/savia de árbol extraña.",
+        "deduction": "No son muertos vivientes convencionales; posible origen forestal o disfraz."
+      },
+      {
+        "source": "Granny (Vidente)",
+        "location": "Choza de la Vidente",
+        "prediction": "Próximo ataque esta noche (8:00 PM) en una isla cercana.",
+        "cost": "Pago requerido",
+        "deduction": "Destino inmediato identificado."
+      },
+      {
+        "source": "Diario de Yip",
+        "location": "Isla - Choza en ruinas (Piedra falsa)",
+        "content": "Mapa de la isla, ubicación de 'Altar Infernal', escrito en Dracónico.",
+        "items_found": ["Vial de polvo verde"]
+      },
+      {
+        "source": "Pergamino del Pacto",
+        "location": "Cueva del Bosque Oscuro",
+        "content": "Firmado hace 60 años. Aldeanos venden almas a Tiamat/Culto del Dragón por protección.",
+        "revelation": "Los aldeanos son cómplices."
+      }
+    ]
+  },
+  "timeline_events": [
+    {
+      "phase": "1. Phlan",
+      "events": ["Reunión con Valhagan", "Interrogatorio a Yip", "Análisis forense con Phyllis", "Predicción de Granny"]
+    },
+    {
+      "phase": "2. Viaje",
+      "encounters": [
+        { "type": "Social", "target": "Gilfron (Mercader)", "action": "Reparar eje de carreta" },
+        { "type": "Skill Challenge", "target": "Loba y cachorros", "outcome": "Evitado mediante Manejo de Animales" },
+        { "type": "Transport", "target": "Barquero viejo", "note": "Confirma origen de Yip" }
+      ]
+    },
+    {
+      "phase": "3. La Isla",
+      "atmosphere": "Lúgubre, habitantes enfermos/endogámicos",
+      "events": ["Niña guía extraña", "Hallazgo del Diario", "Exploración del Bosque Oscuro"]
+    },
+    {
+      "phase": "4. La Cueva",
+      "discovery": "Altar con mural de Tiamat (Serpiente 5 cabezas)",
+      "combat_encounter": {
+        "enemy": "Gibbering Mouther",
+        "outcome": "Victoria rápida"
+      }
+    },
+    {
+      "phase": "5. Preparación",
+      "action": "Confrontar a Ulburto (Anciano)",
+      "defense_plan": [
+        "Línea de aceite en la playa (Fuego)",
+        "Catapultas improvisadas con redes en árboles",
+        "Francotiradores en el granero"
+      ]
+    },
+    {
+      "phase": "6. Clímax - El Audacity",
+      "enemy_force": ["Figuras esqueléticas", "Kobolds"],
+      "environmental_hazards": ["Niebla", "Trampas activadas"],
+      "plot_twist": "Al golpear enemigos, se rompen los disfraces. Son bandidos/cultistas pintados, no fantasmas.",
+      "outcome": "Grupo aborda el barco y derrota a los líderes."
+    }
+  ],
+  "rewards_summary": {
+    "xp_per_player": 450,
+    "gp_per_player": 40,
+    "renown": 1,
+    "downtime_days": 10,
+    "factions_involved": ["Orden del Guantelete", "Arpistas", "Puños Negros (Indirecto)"]
+  }
+}

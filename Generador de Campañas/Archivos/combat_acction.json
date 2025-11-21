@@ -1,0 +1,16 @@
+{
+  "request_type": "COMBAT_ACTION",
+  "turn_id": 12,
+  "actor_id": "CHAR_RANGER",
+  "intent": {
+    "movement": {
+      "target_coords": {"x": 12, "y": 6},
+      "type": "dash" 
+    },
+    "action": {
+      "type": "attack_ranged",
+      "weapon_id": "longbow_01",
+      "target_id": "ENEMY_GOBLIN_A"
+    }
+  }
+}

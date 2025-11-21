@@ -1,0 +1,32 @@
+"missing_dm_data": {
+    "bestiary": [
+      {
+        "id": "MONSTER_001",
+        "name": "Joven Dragón Verde (Venomfang)",
+        "stats": { "hp": 136, "ac": 18, "attacks": ["Aliento Venenoso", "Garras"] },
+        "location": "Thundertree_Tower"
+      }
+    ],
+    "dungeon_maps": [
+      {
+        "id": "DUNGEON_01",
+        "name": "Escondite de los Cragmaw",
+        "rooms": [
+          {
+            "id": "ROOM_1",
+            "description": "Una cueva oscura con dos goblins perezosos haciendo guardia.",
+            "hidden_items": ["Cofre con 50po"],
+            "traps": false
+          },
+          {
+            "id": "ROOM_2",
+            "description": "Perreras con 3 lobos encadenados.",
+            "mechanic": "Si los jugadores calman a los lobos (CD 15), no atacan."
+          }
+        ]
+      }
+    ],
+    "plot_triggers": {
+      "gundren_rescue": "Si Gundren es rescatado, revela la ubicación de la Cueva del Eco."
+    }
+  }

@@ -1,0 +1,24 @@
+"bestiary_cache": {
+  "gibbering_mouther": {
+    "source": "SRD_5e",
+    "stats": { "ac": 9, "hp": 67, "speed": "10 ft, swim 10 ft" },
+    "attributes": { "str": 10, "dex": 6, "con": 16, "int": 3, "wis": 10, "cha": 6 },
+    "actions": [
+      {
+        "name": "Bites",
+        "type": "Melee",
+        "roll_logic": "1d20+2",
+        "damage_logic": "5d6 piercing",
+        "effect": "If target is Medium or smaller, it is prone."
+      },
+      {
+        "name": "Blinding Spittle",
+        "type": "Ranged",
+        "range": "20 ft",
+        "save_dc": 13,
+        "save_stat": "dex",
+        "fail_effect": "Blinded until end of next turn."
+      }
+    ]
+  }
+}

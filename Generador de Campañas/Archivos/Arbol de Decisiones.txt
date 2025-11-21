@@ -1,0 +1,25 @@
+graph TD
+    A[Inicio: Phlan] -->|Aceptan Misión| B(Viaje a la Costa)
+    B -->|Encuentro| C{¿Cómo llegar a la Isla?}
+    C -->|Persuadir| D[Barco de Warsh]
+    C -->|Robar/Alquilar| E[Bote Propio]
+    
+    D & E --> F[Llegada a la Aldea Brumosa]
+    
+    F --> G{Fase de Investigación}
+    G -->|Ruta Social| H[Hablar con las Ancianas/Niña]
+    G -->|Ruta Sigilo| I[Investigar Granero/Ahumadero]
+    G -->|Ruta Fuerza| J[Intimidar a Aldeanos]
+    
+    H & I & J --> K[Revelación: El Pacto con el Culto]
+    
+    K --> L{El Ataque del Barco}
+    L -->|Opción A| M[Defender la Playa]
+    L -->|Opción B| N[Abordar el Barco Fantasma]
+    
+    M --> O[Combate Defensivo]
+    N --> P[Combate contra el Capitán]
+    
+    O & P --> Q{Desenlace}
+    Q -->|Victoria| R[El Barco se hunde / Maldición rota]
+    Q -->|Huida| S[Aldea destruida / Amenaza persiste]

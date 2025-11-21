@@ -1,0 +1,20 @@
+{
+  "campaign_meta": {
+    "adventure_code": "DDEX1-3",
+    "title": "Shadows over the Moonsea",
+    "current_phase": "INVESTIGATION_PHLAN"
+  },
+  "investigation_board": {
+    "clues_found": {
+      "forensic_resin": false,  // Pista de la Sanadora
+      "madman_testimony": true, // Pista de Yip
+      "dragon_cult_pact": false // Pista de la Cueva
+    }
+  },
+  "world_state": {
+    "npc_statuses": {
+      "npc_yip": { "condition": "traumatized", "location": "Kelemvor_Temple" },
+      "npc_ulburto": { "condition": "alive", "secret": "cult_leader" }
+    }
+  }
+}

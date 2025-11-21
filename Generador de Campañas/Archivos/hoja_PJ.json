@@ -1,0 +1,118 @@
+{
+  "campaign_meta": {
+    "title": "La Mina Perdida de Phandelver",
+    "current_act": 1,
+    "party_location_id": "LOC_001"
+  },
+  "players": [
+    {
+      "id": "CHAR_001",
+      "identity": {
+        "class": "Guerrero",
+        "level": 1,
+        "race": "Humano",
+        "background": "Noble",
+        "alignment": "Legal Neutral",
+        "xp": 0
+      },
+      "stats": {
+        "str": 16,
+        "dex": 9,
+        "con": 15,
+        "int": 11,
+        "wis": 13,
+        "cha": 14,
+        "passive_perception": 13
+      },
+      "combat_status": {
+        "hp_max": 12,
+        "hp_current": 12,
+        "ac": 17,
+        "speed_ft": 30,
+        "hit_dice": "1d10"
+      },
+      "narrative_traits": {
+        "personality": "Mis halagos hacen sentirse importantes... [cite: 34]",
+        "ideal": "Responsabilidad: Los nobles deben proteger al pueblo. [cite: 37]",
+        "bond": "Mi hacha a dos manos es una herencia familiar. [cite: 39]",
+        "flaw": "Me cuesta resistirme a la tentación de las riquezas. [cite: 48]"
+      },
+      "features": [
+        { "name": "Tomar Aliento", "type": "active", "recharge": "short_rest" },
+        { "name": "Posición de Privilegio", "type": "social", "description": "Bienvenido en la alta sociedad... [cite: 84]" }
+      ],
+      "inventory": [
+        { "item": "Hacha a dos manos", "damage": "1d12+3", "type": "weapon" },
+        { "item": "Cota de malla", "ac_bonus": 16, "stealth_disadvantage": true, "type": "armor" }
+      ]
+    },
+    {
+      "id": "CHAR_004",
+      "identity": {
+        "class": "Mago",
+        "level": 1,
+        "race": "Alto Elfo",
+        "background": "Acólito"
+      },
+      "magic_system": {
+        "type": "spellbook",
+        "spell_save_dc": 13,
+        "spell_attack_bonus": 5,
+        "slots": { "lvl_1": 2 },
+        "cantrips_known": ["Mano de mago", "Prestidigitación", "Rayo de escarcha", "Agarre electrizante"],
+        "spellbook_contents": [
+          "Armadura de mago", "Detectar magia", "Dormir", "Escudo", "Manos ardientes", "Proyectil mágico" [cite: 633]
+        ],
+        "prepared_spells": [] 
+      }
+    }
+  ],
+  "world_state": {
+    "locations": [
+      {
+        "id": "LOC_001",
+        "name": "Phandalin",
+        "description": "Pueblo minero que necesita ser civilizado [cite: 125]",
+        "status": "Opressed by Redbrands"
+      },
+      {
+        "id": "LOC_002",
+        "name": "Thundertree",
+        "description": "Ruinas invadidas por zombis de ceniza y un dragón [cite: 863]",
+        "danger_level": "High"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "NPC_001",
+        "name": "Gundren Rockseeker",
+        "relation_tags": ["Primo del Clérigo", "Patrón"],
+        "status": "Missing"
+      },
+      {
+        "id": "NPC_002",
+        "name": "Báculo de Cristal",
+        "faction": "Los Carmesíes",
+        "relation_tags": ["Enemigo del Pícaro"],
+        "notes": "Líder mago que ordenó la muerte del Pícaro [cite: 506]"
+      }
+    ]
+  },
+  "quest_log": [
+    {
+      "id": "QUEST_MAIN",
+      "title": "La Mina Perdida",
+      "type": "Main Story",
+      "assigned_to": ["ALL"],
+      "objective": "Encontrar a Gundren y el mapa de la mina"
+    },
+    {
+      "id": "QUEST_SIDE_01",
+      "title": "Venganza Personal",
+      "type": "Personal",
+      "assigned_to": ["CHAR_PICARO"],
+      "target_npc": "NPC_002",
+      "description": "Vengarse de quien casi consigue que te maten en los Carmesíes [cite: 508]"
+    }
+  ]
+}

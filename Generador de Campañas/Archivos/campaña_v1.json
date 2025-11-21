@@ -1,0 +1,61 @@
+{
+  "adventure_meta": {
+    "code": "DDEX1-3",
+    "title": "Shadows over the Moonsea",
+    "season": "Tyranny of Dragons",
+    "suggested_level": "1-4"
+  },
+  "quest_log": [
+    {
+      "id": "MAIN_QUEST",
+      "title": "El Azote del Mar",
+      "objective": "Localizar y neutralizar el barco fantasma.",
+      "reward_gp": 100,
+      "status": "active"
+    }
+  ],
+  "world_state": {
+    "locations": [
+      {
+        "id": "LOC_ISLAND",
+        "name": "Isla de los Condenados",
+        "atmosphere": "Niebla perpetua, olor a pescado podrido y desesperación.",
+        "hidden_secrets": true
+      }
+    ],
+    "clue_tracker": {
+      "found_logbook": false,
+      "spoke_to_girl": false,
+      "discovered_pact": false,
+      "mystery_level": "High"
+    },
+    "npcs": [
+      {
+        "id": "NPC_WARSH",
+        "role": "Transporte",
+        "trait": "Cobarde pero codicioso",
+        "alive": true
+      },
+      {
+        "id": "BOSS_CAPTAIN",
+        "type": "Undead",
+        "weakness": "Radiant Damage",
+        "location": "Ship Deck"
+      }
+    ]
+  },
+  "encounters": [
+    {
+      "id": "ENC_01",
+      "type": "Investigation",
+      "trigger": "Explorar el Granero",
+      "clue_reward": "Diario del Pescador (Revela el pacto)"
+    },
+    {
+      "id": "ENC_FINAL",
+      "type": "Combat",
+      "enemies": ["Esqueletos", "Capitán Fantasma"],
+      "terrain_effect": "Cubierta del barco (Movimiento difícil)"
+    }
+  ]
+}

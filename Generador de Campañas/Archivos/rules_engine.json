@@ -1,0 +1,18 @@
+"rules_engine": {
+  "difficulty_table": {
+    "very_easy": 5,
+    "easy": 10,
+    "medium": 15,
+    "hard": 20,
+    "impossible": 30
+  },
+  "scene_checks": {
+    "investigate_bones": {
+      "primary_skill": "Medicine",
+      "secondary_skill": "Investigation",
+      "dc": 15,
+      "success_info": "Encuentras resina de árbol.",
+      "fail_info": "Parecen huesos normales, quizás muy viejos."
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "CAMPAIGN_MANIFEST": {
+    "meta": {
+      "title": "DDEX1-3: Shadows over the Moonsea",
+      "system": "D&D 5e",
+      "dm_style": "Narrative-Tactical (Theater of the Mind)",
+      "current_phase": "ACT_1_INVESTIGATION",
+      "global_clock": "Day 1, Morning"
+    },
+    "party_roster": [
+      {
+        "id": "CHAR_DUCK",
+        "name": "Duck",
+        "race": "Aarakocra",
+        "class": "Monk",
+        "level": 2,
+        "status": { "hp_current": 15, "hp_max": 15, "condition": "Normal" },
+        "inventory": ["Quarterstaff", "Darts", "Explorer's Pack"],
+        "traits": "Espíritu de pato/Kenku. Tiende a caer inconsciente."
+      },
+      {
+        "id": "CHAR_KBAR",
+        "name": "K-Bar",
+        "race": "Human",
+        "class": "Ranger",
+        "level": 2,
+        "status": { "hp_current": 18, "hp_max": 18, "condition": "Normal" },
+        "role": "Arquero/Rastreador"
+      },
+      {
+        "id": "CHAR_DEREK",
+        "name": "Derek",
+        "race": "Tiefling",
+        "class": "Wizard",
+        "level": 2,
+        "status": { "hp_current": 12, "hp_max": 12, "condition": "Normal" },
+        "background": "Urchin"
+      },
+      {
+        "id": "CHAR_SQUABBLES",
+        "name": "Squabbles",
+        "race": "Kobold",
+        "class": "Warlock",
+        "level": 2,
+        "status": { "hp_current": 14, "hp_max": 14, "condition": "Normal" },
+        "traits": "Caótico, busca atención."
+      }
+    ]
+  },
+
+  "STORY_ENGINE": {
+    "investigation_board": {
+      "mystery_status": "Unsolved",
+      "clues_found": {
+        "forensic_resin": false,
+        "madman_testimony": false,
+        "yip_diary": false,
+        "cult_pact": false
+      },
+      "revelations_unlocked": {
+        "ghost_ship_pattern": false,
+        "island_location": false,
+        "fake_ghosts": false
+      }
+    },
+    "quest_log": [
+      {
+        "id": "MAIN_QUEST",
+        "title": "El Azote del Mar",
+        "giver": "Valhagan (Sepulturero)",
+        "objective": "Detener los ataques del barco fantasma.",
+        "status": "Active"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "NODE_PHLAN_GRAVEYARD",
+        "description": "Punto de inicio. Valhagan explica los ataques y menciona al loco Yip.",
+        "leads_to": ["NODE_TEMPLE_KELEMVOR", "NODE_TAVERN", "NODE_HEALER"]
+      },
+      {
+        "id": "NODE_TEMPLE_KELEMVOR",
+        "npc": "NPC_YIP",
+        "clue_reward": "madman_testimony",
+        "description": "Yip está atado, gritando sobre 'Ojos Verdes' y niebla."
+      },
+      {
+        "id": "NODE_HEALER",
+        "npc": "NPC_PHYLLIS",
+        "clue_reward": "forensic_resin",
+        "description": "Phyllis muestra huesos cubiertos de savia negra. NO son muertos vivientes normales."
+      },
+      {
+        "id": "NODE_ISLAND_VILLAGE",
+        "description": "Aldea brumosa, gente extraña. Acceso al granero y bosque.",
+        "locked_by": "island_location",
+        "leads_to": ["NODE_BARN", "NODE_DARK_FOREST"]
+      },
+      {
+        "id": "NODE_DARK_FOREST_CAVE",
+        "description": "Cueva oculta con el altar a Tiamat.",
+        "encounter": "ENC_GIBBERING",
+        "clue_reward": "cult_pact"
+      }
+    ]
+  },
+
+  "WORLD_STATE": {
+    "npcs": [
+      { "id": "NPC_VALHAGAN", "role": "Quest Giver", "attitude": "Desperate" },
+      { "id": "NPC_YIP", "role": "Witness", "attitude": "Insane" },
+      { "id": "NPC_ALIED_BURRAL", "role": "Black Fist Knight", "attitude": "Skeptical" },
+      { "id": "NPC_ULBURTO", "role": "Village Elder", "secret": "Cult Collaborator" }
+    ],
+    "locations": {
+      "LOC_PHLAN": "Safe",
+      "LOC_ISLAND": "Hostile/Secretive"
+    }
+  },
+
+  "RULES_AND_BEASTS": {
+    "difficulty_table": {
+      "DC_EASY": 10,
+      "DC_MODERATE": 15,
+      "DC_HARD": 20
+    },
+    "skill_checks": {
+      "calm_yip": { "skill": "Persuasion/Medicine", "dc": 15 },
+      "identify_resin": { "skill": "Nature/Medicine", "dc": 15 },
+      "navigate_fog": { "skill": "Survival", "dc": 15 }
+    },
+    "bestiary_db": {
+      "fake_ghost_bandit": {
+        "name": "Bandido (Disfraz de Fantasma)",
+        "stats": { "ac": 12, "hp": 11, "speed": 30 },
+        "actions": [{ "name": "Scimitar", "hit_bonus": 3, "damage": "1d6+1 slashing" }],
+        "weakness": "Reveal: Si recibe daño > 5, la pintura brilla menos y se ve la carne."
+      },
+      "gibbering_mouther": {
+        "name": "Balbuceador",
+        "stats": { "ac": 9, "hp": 67 },
+        "actions": [{ "name": "Bites", "hit_bonus": 2, "damage": "5d6 piercing" }],
+        "special": "Gibbering: Wisdom Save DC 10 or move erratically."
+      },
+      "kobold_cultist": {
+        "name": "Kobold Cultista",
+        "stats": { "ac": 12, "hp": 5 },
+        "actions": [{ "name": "Dagger", "hit_bonus": 4, "damage": "1d4+2 piercing" }],
+        "special": "Pack Tactics"
+      }
+    }
+  },
+
+  "TACTICAL_ABSTRACT": {
+    "description": "Sistema de zonas para combate sin grid preciso.",
+    "scenes": {
+      "SCENE_BARN_AMBUSH": {
+        "visual": "Granero oscuro, olor a pescado podrido.",
+        "zones": [
+          { "id": "Z_ENTRANCE", "cover": "None", "light": "Dim" },
+          { "id": "Z_RAFTERS", "cover": "Half", "advantage": "Ranged", "hazard": "Fall damage 1d6" },
+          { "id": "Z_HAYSTACKS", "cover": "Total", "flammable": true }
+        ]
+      },
+      "SCENE_GHOST_SHIP": {
+        "visual": "Cubierta del 'Audacity', niebla espesa, suelo resbaladizo.",
+        "zones": [
+          { "id": "Z_MAIN_DECK", "terrain": "Difficult (Slippery)", "fog": "Heavily Obscured" },
+          { "id": "Z_HELM", "elevation": "High", "occupant": "Boss_Captain" },
+          { "id": "Z_CARGO_HOLD", "light": "Darkness" }
+        ]
+      }
+    }
+  }
+}

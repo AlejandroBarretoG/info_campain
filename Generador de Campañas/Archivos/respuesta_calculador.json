@@ -1,0 +1,28 @@
+{
+  "status": "SUCCESS",
+  "validation": {
+    "movement_valid": true,
+    "remaining_movement": 0,
+    "line_of_sight": true,
+    "range_check": "optimal" // o "disadvantage" si está lejos
+  },
+  "resolution": {
+    "attack_roll_required": 14, // AC del Goblin
+    "modifiers": {
+      "dex": 3,
+      "proficiency": 2,
+      "cover": -2 // El goblin tenía cobertura parcial
+    },
+    "dice_simulation": {
+      "d20_roll": 15, // El programa tira el dado (opcional) o pide a la IA que tire
+      "final_result": 18,
+      "hit": true,
+      "damage": 6
+    },
+    "target_status": {
+      "id": "ENEMY_GOBLIN_A",
+      "hp_remaining": 1,
+      "condition": "alive"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+"tactical_maps": {
+  "barn_encounter": {
+    "difficulty_modifier": "Normal",
+    "visual_url": "path/to/generated_image.png",
+    "zones": [
+      {
+        "id": "zone_entrance",
+        "description": "Puerta principal del granero",
+        "connected_to": ["zone_loft", "zone_center"],
+        "cover": "None"
+      },
+      {
+        "id": "zone_loft",
+        "description": "Altillo con heno",
+        "advantage": "Ranged Attacks (Height)",
+        "connected_to": ["zone_entrance"],
+        "hazards": ["Caída 10ft"]
+      }
+    ],
+    "enemy_placement": {
+      "sniper_goblin": "zone_loft",
+      "tank_orc": "zone_center"
+    }
+  }
+}
